@@ -1,0 +1,32 @@
+.footer {
+  padding: 2rem;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+body.light-theme .footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e0e0e0;
+}
+
+body.dark-theme .footer {
+  background-color: #0f0f0f;
+  border-top: 1px solid #333;
+}
+
+.footer-content p {
+  margin: 0.5rem 0;
+}
+
+body.light-theme .footer-content p {
+  color: #666;
+}
+
+body.dark-theme .footer-content p {
+  color: #a0a0a0;
+}
+
+.footer-tagline {
+  font-size: 0.9rem;
+  font-style: italic;
+}
